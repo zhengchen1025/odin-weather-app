@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Forecast</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Weather App</h1>
+      <div class="input-group">
+        <div class="input-row">
+          <input
+            id="cityInput"
+            type="text"
+            placeholder="Enter city name"
+            autocomplete="off"
+          />
+          <div class="toggle-group">
+            <label class="switch">
+              <input type="checkbox" id="unitToggle" />
+              <span class="slider"></span>
+            </label>
+            <span id="unitLabel">°C</span>
+          </div>
+        </div>
+        <button id="btn">Get Weather</button>
+      </div>
+      <div id="result" class="result"></div>
+      <img id="weatherGif" alt="Weather GIF" style="display: none" />
+    </div>
+    <script src="scripts.js"></script>
+  </body>
+</html>
